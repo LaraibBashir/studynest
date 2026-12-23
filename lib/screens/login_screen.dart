@@ -11,7 +11,7 @@ class LoginScreen extends StatefulWidget {
 
 class _LoginScreenState extends State<LoginScreen> {
   TextEditingController emailController =
-      TextEditingController(text: 'taba@studynest.app');
+      TextEditingController(text: 'laraib@studynest.app');
   TextEditingController passwordController =
       TextEditingController(text: '123456');
 

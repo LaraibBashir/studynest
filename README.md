@@ -12,7 +12,7 @@ StudyNest is a small exercise in turning a mobile design into Flutter widgets, u
 
 <img src="docs/screenshots/home.png" alt="Home screen with session totals and list" width="230"> <img src="docs/screenshots/profile.png" alt="Profile screen" width="230">
 
-The name, sessions and completion rate shown are fixed sample data.
+The name, sessions and completion rate shown are fixed sample data. These screenshots were taken before the sample name was changed, so they show the one from the original design.
 
 | Screen | Works | Placeholder |
 |---|---|---|
@@ -65,4 +65,4 @@ Sessions cannot be edited, deleted or marked as done, and they disappear when th
 
 ## Author
 
-**Laraib Bashir**, Software Engineering student, Sir Syed University of Engineering & Technology, Karachi. Built in October 2026.
+**Laraib Bashir**, Software Engineering student, Sir Syed University of Engineering & Technology, Karachi. Built in October 2026. The Figma interface design was provided by the course instructor.

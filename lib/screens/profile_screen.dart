@@ -54,19 +54,19 @@ class ProfileScreen extends StatelessWidget {
                     CircleAvatar(
                       radius: 32,
                       backgroundColor: Color(0xFFF4A83A),
-                      child: Text('TS',
+                      child: Text('LB',
                           style: TextStyle(
                               color: Colors.white,
                               fontSize: 20,
                               fontWeight: FontWeight.bold)),
                     ),
                     SizedBox(height: 8),
-                    Text('Taba Sualeh',
+                    Text('Laraib Bashir',
                         style: TextStyle(
                             color: Colors.white,
                             fontSize: 16,
                             fontWeight: FontWeight.bold)),
-                    Text('taba@studynest.app',
+                    Text('laraib@studynest.app',
                         style: TextStyle(color: Colors.white70, fontSize: 10)),
                   ],
                 ),

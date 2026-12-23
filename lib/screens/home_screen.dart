@@ -99,7 +99,7 @@ class _HomeScreenState extends State<HomeScreen> {
               style: TextStyle(color: Colors.white70, fontSize: 10)),
           const SizedBox(height: 4),
           const Text(
-            'Hello, Taba!',
+            'Hello, Laraib!',
             style: TextStyle(
                 color: Colors.white, fontSize: 22, fontWeight: FontWeight.bold),
           ),
