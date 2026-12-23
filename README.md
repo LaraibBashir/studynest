@@ -10,6 +10,8 @@ StudyNest is a small exercise in turning a mobile design into Flutter widgets, u
 
 ## Screens
 
+<img src="docs/screenshots/home.png" alt="Home screen with session totals and list" width="230"> <img src="docs/screenshots/profile.png" alt="Profile screen" width="230">
+
 | Screen | Works | Placeholder |
 |---|---|---|
 | Login | Show or hide password, loading state | Accepts anything; "Sign up" and "Forgot password?" do nothing |
